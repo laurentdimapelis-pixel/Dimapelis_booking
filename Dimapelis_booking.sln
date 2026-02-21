@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dimapelis_booking", "Dimapelis_booking.csproj", "{277E9206-97E0-4F82-8A7E-D02774D77310}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{277E9206-97E0-4F82-8A7E-D02774D77310}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{277E9206-97E0-4F82-8A7E-D02774D77310}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{277E9206-97E0-4F82-8A7E-D02774D77310}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{277E9206-97E0-4F82-8A7E-D02774D77310}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3FE7B839-5A06-49CA-BFB2-6FF9D151AABE}
+	EndGlobalSection
+EndGlobal
